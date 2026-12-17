@@ -5,21 +5,21 @@
 class BasetenRc < Formula
   desc "CLI for Baseten, including unstable release candidates"
   homepage "https://github.com/basetenlabs/baseten-cli"
-  version "1.11.0"
+  version "1.12.0-rc.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.11.0/baseten_1.11.0_darwin_amd64.tar.gz"
-      sha256 "0156c408dc78d290af22148de73b517cf0791ebc605f37f00335dc34261f47db"
+      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.12.0-rc.1/baseten_1.12.0-rc.1_darwin_amd64.tar.gz"
+      sha256 "9a5e3028d64ccbef6fbb3fefe33ed1334bb34ad0db3ea8caa8d12090b1841aa7"
 
       define_method(:install) do
         bin.install "baseten"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.11.0/baseten_1.11.0_darwin_arm64.tar.gz"
-      sha256 "451668329675ecc0ea89eb6368d3b6c8a49d370e2d7fe074ec3af7b87be62c6a"
+      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.12.0-rc.1/baseten_1.12.0-rc.1_darwin_arm64.tar.gz"
+      sha256 "621bce5021300b9a4c20c141603260c1f5af210293158cb7f8ff32a98bf6cd27"
 
       define_method(:install) do
         bin.install "baseten"
@@ -29,15 +29,15 @@ class BasetenRc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.11.0/baseten_1.11.0_linux_amd64.tar.gz"
-      sha256 "b8536f4177c7508479b6bac0e9d9280d7c52838be3cea026ec3995ca7bd0e7de"
+      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.12.0-rc.1/baseten_1.12.0-rc.1_linux_amd64.tar.gz"
+      sha256 "5e41cf2482ba1b0e0c76e048fb29b44e9dde50c4cc4098bd9369bfa103be6210"
       define_method(:install) do
         bin.install "baseten"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.11.0/baseten_1.11.0_linux_arm64.tar.gz"
-      sha256 "2a4e83c2b44e62fde1db37bb90e20b06a6956e13903c193cd6106ee7329cd669"
+      url "https://github.com/basetenlabs/baseten-cli/releases/download/v1.12.0-rc.1/baseten_1.12.0-rc.1_linux_arm64.tar.gz"
+      sha256 "c59a7ec0406c0f7da7e32b3d312b7734d8393565bf6f6e2f6b089967c0efb70f"
       define_method(:install) do
         bin.install "baseten"
       end
