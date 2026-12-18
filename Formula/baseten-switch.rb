@@ -5,8 +5,8 @@
 class BasetenSwitch < Formula
   desc "Local gateway routing AI coding harnesses between native providers and Baseten"
   homepage "https://github.com/basetenlabs/baseten-switch"
-  url "https://github.com/basetenlabs/baseten-switch/releases/download/v0.8.3/baseten-switch_0.8.3_darwin_universal.zip"
-  sha256 "f7f3f14e1a09686c5d8c945943fc4c60aa0682e1b0385b642e27f0d77b4ff497"
+  url "https://github.com/basetenlabs/baseten-switch/releases/download/v0.9.0/baseten-switch_0.9.0_darwin_universal.zip"
+  sha256 "88b301db2526ffa15bd21e03d61d1a9665c7438abeec58c0790555ebe9a15545"
   license "MIT"
 
   depends_on "basetenlabs/baseten/baseten"
